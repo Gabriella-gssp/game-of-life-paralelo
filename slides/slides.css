@@ -1,0 +1,31 @@
+.reveal {
+  font-size: 30px;
+}
+
+.reveal .slides section {
+  font-size: 0.88em;
+}
+
+.reveal pre code {
+  font-size: 0.85em;
+  line-height: 1.4;
+  max-height: 340px;
+}
+
+.reveal pre {
+  font-size: 0.85em;
+  width: 100%;
+}
+
+.reveal table {
+  font-size: 0.82em;
+}
+
+.reveal blockquote {
+  font-size: 0.85em;
+  width: 95%;
+}
+
+.reveal .columns {
+  gap: 1em;
+}
