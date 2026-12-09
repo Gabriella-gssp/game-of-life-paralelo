@@ -15,7 +15,7 @@ Trabalho final da disciplina de Computação Paralela e Sistemas Distribuídos �
 ├── benchmark.py               # Execução dos benchmarks e geração do gráfico de speedup
 ├── visualizer.py               # Visualização interativa da simulação com pygame
 ├── main.py                    # CLI de entrada (benchmark / visualize)
-├── relatorio/                  # Relatório técnico completo (md e pdf)
+├── relatorio/                  # Relatório técnico completo (pdf)
 ├── slides/                     # Slides da apresentação (reveal.js)
 └── speedup.png                 # Gráfico de speedup gerado pelo benchmark
 ```
@@ -49,4 +49,4 @@ python main.py visualize --rows 150 --cols 200
 
 O grid é dividido horizontalmente em faixas entre os workers (threads ou processos). A única dependência entre faixas adjacentes ocorre nas bordas, resolvida com **ghost rows** (linhas fantasma) trocadas antes de cada geração. Um *double-buffering* evita leitura/escrita simultâneas no mesmo grid. Os resultados de speedup obtidos são analisados à luz da Lei de Amdahl no relatório técnico.
 
-Veja o relatório completo em [`relatorio/relatorio.md`](relatorio/relatorio.md) (ou [`relatorio/relatorio.pdf`](relatorio/relatorio.pdf)) e os slides da apresentação em [`slides/`](slides/).
+Veja o relatório completo em [`relatorio/relatorio.pdf`](relatorio/relatorio.pdf) e os slides da apresentação em [`slides/`](slides/).
